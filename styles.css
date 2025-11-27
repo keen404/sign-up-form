@@ -138,3 +138,13 @@ input:invalid {
 .below-my-form > * {
     margin-bottom: 15px;
 }
+
+.below-my-form > button {
+    appearance: none;
+    padding: 14px 38px;
+    border-radius: 6px;
+    border: 1px none;
+    background-color: rgba(79, 121, 66, 1);
+    color: white;
+    font-weight: bold;
+}
