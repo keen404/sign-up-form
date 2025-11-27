@@ -110,11 +110,19 @@ div > label {
     flex-wrap: wrap;
     justify-content:  space-between;
     width: 100%;
-    padding-right: 30%;
+    padding-right: 27%;
     box-shadow: 20px 5px 10px rgba(0, 0, 0, 0.2);
 }
 
 #my-form > h1 {
     flex-basis: 100%;
     padding-bottom: 4%;
+}
+
+label + input {
+    appearance: none;
+    border-radius: 5px;
+    height: 26px;
+    width: 82%;
+    border: 1px solid rgba(0, 0, 0, 0.1);
 }
