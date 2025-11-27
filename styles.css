@@ -126,3 +126,7 @@ label + input {
     width: 82%;
     border: 1px solid rgba(0, 0, 0, 0.1);
 }
+
+input:invalid {
+    border-color: rgba(255, 30, 30, 0.8);
+}
