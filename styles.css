@@ -159,3 +159,12 @@ div > label {
     font-weight: 600;
     letter-spacing: 1.4px;
 }
+
+#my-form > h1 {
+    font-size: 27px;
+    color: rgba(0, 0, 0, 0.87);
+}
+
+article > * {
+    color: rgba(0, 0, 0, 0.82);
+}
