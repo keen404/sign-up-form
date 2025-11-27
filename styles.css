@@ -130,3 +130,11 @@ label + input {
 input:invalid {
     border-color: rgba(255, 30, 30, 0.8);
 }
+
+.below-my-form {
+    padding-left: 6%;
+}
+
+.below-my-form > * {
+    margin-bottom: 15px;
+}
