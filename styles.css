@@ -102,15 +102,19 @@ div > label {
 #my-form > div {
     display: inline-block;
     flex-basis: 50%;
+    padding-bottom: 4%;
 }
 
 #my-form {
     display: flex;
     flex-wrap: wrap;
+    justify-content:  space-between;
     width: 100%;
-    padding-right: 50%;
+    padding-right: 30%;
+    box-shadow: 10px 5px 10px rgba(0, 0, 0, 0.2);
 }
 
 #my-form > h1 {
     flex-basis: 100%;
+    padding-bottom: 4%;
 }
