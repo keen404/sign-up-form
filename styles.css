@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0px 15%;
+    background-color: rgb(14, 14, 14);
+    height: 100vh;
+}
+
+main {
+    display: flex;
+    background-color: white;
+    height: 100vh;
+}
+
+aside {
+    height: 100vh;
+    width: 37.4%;
+}
+
+aside > #sidebar-bg {
+    height: 100vh;
+    display: block;
+    overflow: hidden;
+}
+
+aside > .odin-logo {
+    position: absolute;
+    display: flex;
+    top: 20%;
+    background-color: rgba(0, 0, 0, 0.4);
+    width: 53vh;
+    justify-content: center;
+    padding: 10px;
+}
+
+.odin-logo > img {
+    width: 20%;
+    overflow: hidden;
+}
+
+.odin-logo > p {
+    color: white;
+    font-size: 84px;
+    line-height: 140px;
+}
+
+
+
+aside > p {
+    position: absolute;
+    bottom: 10px;
+    left: 22%;
+    color: white;
+}
+
+aside > p a:link {
+    color: white;
+}
+aside > p a:visited {
+    color: white;
+}
+aside > p a:hover {
+    color: white;
+}
+
+section > :not(.form-container) {
+    padding-left: 6%;
+}
+
+section {
+    padding-top: 13%;
+}
+
+article > * {
+    margin-bottom: 3%;
+    margin-right: 15%;
+    font-size: 26px;
+    font-weight: bold
+}
+
+form {
+    background-color: white;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    margin-bottom: 20px;
+    padding-left: 6%;
+}
+
+section {
+    background-color: whitesmoke;
+}
+
+
+div > label {
+    display: block;
+}
+
+#my-form > div {
+    display: inline-block;
+    flex-basis: 50%;
+}
+
+#my-form {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    padding-right: 50%;
+}
+
+#my-form > h1 {
+    flex-basis: 100%;
+}
