@@ -111,7 +111,7 @@ div > label {
     justify-content:  space-between;
     width: 100%;
     padding-right: 30%;
-    box-shadow: 10px 5px 10px rgba(0, 0, 0, 0.2);
+    box-shadow: 20px 5px 10px rgba(0, 0, 0, 0.2);
 }
 
 #my-form > h1 {
