@@ -126,9 +126,15 @@ div > label {
 label + input {
     appearance: none;
     border-radius: 5px;
-    height: 26px;
+    height: 33px;
     width: 82%;
     border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+label + input:focus {
+    outline: none;
+    border-color: rgba(0, 0, 255, 0.7);
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2)
 }
 
 input:invalid {
@@ -149,8 +155,9 @@ input:invalid {
     border-radius: 6px;
     border: 1px none;
     background-color: rgba(79, 121, 66, 1);
-    color: white;
-    font-weight: bold;
+    color: rgba(255, 255, 255, 0.89);
+    font-weight: 800;
+    font-size: 16px;
     box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2);
 }
 
@@ -180,3 +187,11 @@ article > * {
     color: rgba(0, 0, 0, 0.9);
     word-spacing: -6px;
 }
+
+.below-my-form > p > a:link,
+.below-my-form > p > a:visited,
+.below-my-form > p > a:hover {
+    color: rgba(79, 121, 66, 1);
+    font-weight: 600;
+}
+
